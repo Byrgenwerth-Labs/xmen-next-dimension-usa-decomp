@@ -208,6 +208,12 @@ The tools come from the decompilations of [Hard Hitter Tennis](https://github.co
 
 </details>
 <details>
+<summary><b>Licence</b></summary>
+
+The project's own work is dedicated to the public domain under [CC0 1.0](LICENSE). That isn't every file: [LICENSE](LICENSE) names what it doesn't cover, among it code and libraries by others, which keep their own licences (some the GNU General Public License), the pictures of this page, and the game itself.
+
+</details>
+<details>
 <summary><b>Disclaimer</b></summary>
 
 No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game's executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
